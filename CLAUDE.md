@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `emergencias.pt` is a small React 18 SPA that visualises Portuguese civil-protection incidents (all incidents + FMA — *Fogos de Maior Amplitude*, "large-scale fires"). Deployed as **Cloudflare Pages**, serving the Vite `build/` output. A **Pages Function** in `functions/api/` proxies the Fogos.pt public API and injects the `X-API-Key` header — the frontend never talks to `api.fogos.pt` directly, and the key never reaches the browser.
 
-Stack: **Vite 5** + React 18 + `react-router-dom` 6 + `@reduxjs/toolkit` 2 (with `react-redux` 9) + `react-leaflet` 4 + Tailwind 3 + Vitest. Pages Functions run on the Cloudflare Workers runtime. Project is ESM-only (`"type": "module"`).
+Stack: **Vite 6** + React 18 + `react-router-dom` 6 + `@reduxjs/toolkit` 2 (with `react-redux` 9) + `react-leaflet` 4 + Tailwind 3 + Vitest. Pages Functions run on the Cloudflare Workers runtime. Project is ESM-only (`"type": "module"`).
 
 ## Commands
 
